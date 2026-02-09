@@ -1,0 +1,70 @@
+{
+  "name": "Daniele Alves - Cuidadora & Guia de Turismo",
+  "short_name": "Daniele Alves",
+  "description": "Profissional com formação dupla em Cuidadora de Pessoas e Técnica em Guia de Turismo, oferecendo serviços especializados com segurança, companhia e profissionalismo.",
+  "start_url": "https://cuidadoradanialves.com.br",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#4a90e2",
+  "categories": ["services", "healthcare", "tourism"],
+  "screenshots": [
+    {
+      "src": "/Imagens/Cuidadora Dani Alves.jpg",
+      "sizes": "192x192",
+      "type": "image/jpg"
+    }
+  ],
+  "icons": [
+    {
+      "src": "/Imagens/Cuidadora Dani Alves.jpg",
+      "sizes": "192x192",
+      "type": "image/jpg",
+      "purpose": "any"
+    },
+    {
+      "src": "/Imagens/Cuidadora Dani Alves.jpg",
+      "sizes": "512x512",
+      "type": "image/jpg",
+      "purpose": "any"
+    }
+  ],
+  "author": {
+    "name": "Daniele Aparecida Rocha Alves",
+    "url": "https://cuidadoradanialves.com.br",
+    "email": "danielecuidadaradtna@gmail.com"
+  },
+  "contact": {
+    "phone": "+55 38 98827-0393",
+    "email": "danielecuidadaradtna@gmail.com"
+  },
+  "shortcuts": [
+    {
+      "name": "Entre em Contato",
+      "short_name": "Contato",
+      "description": "Seção de contato",
+      "url": "https://cuidadoradanialves.com.br#contact",
+      "icons": [
+        {
+          "src": "/Imagens/Cuidadora Dani Alves.jpg",
+          "sizes": "192x192",
+          "type": "image/jpg"
+        }
+      ]
+    },
+    {
+      "name": "Serviços",
+      "short_name": "Serviços",
+      "description": "Conheça nossos serviços",
+      "url": "https://cuidadoradanialves.com.br#services",
+      "icons": [
+        {
+          "src": "/Imagens/Cuidadora Dani Alves.jpg",
+          "sizes": "192x192",
+          "type": "image/jpg"
+        }
+      ]
+    }
+  ]
+}

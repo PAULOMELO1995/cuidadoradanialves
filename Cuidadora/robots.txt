@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /private
+Disallow: /temp
+
+# Diretivas específicas para Google
+User-agent: Googlebot
+Allow: /
+
+# Diretivas específicas para Bing
+User-agent: Bingbot
+Allow: /
+
+# Sitemap
+Sitemap: https://cuidadoradanialves.com.br/sitemap.xml
+
+# Velocidade de rastreamento
+Crawl-delay: 1
